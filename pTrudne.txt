@@ -1,20 +1,20 @@
+Symbol Newtona to:
+n!
+n do potêgi k
+n! dzielone przez k!
+n! dzielone przez k! razy (n-k)!
+d
+Kombinacja bez powtórzeñ:
+wyra¿a j¹ symbol Newtona: na ile sposobów mo¿na wybraæ k elementów z n-elementowego zbioru
+nie wyra¿a jej symbol Newtona
+n!
+n do potêgi k
+a
 Jak¹ wartoœæ ma jednostka urojona podniesiona do kwadratu?
 1
 2
 -1
 -2
-c
-Który kraj ma najwiêksze z³o¿a ropy na œwiecie?
-Rosja
-Zjednoczone Emiraty Arabskie
-Wenezuela
-Kanada
-c
-Na ile krajów rozpad³a siê Jugos³awia w latach 90?
-3
-4
-5
-6
 c
 Ile oko³o w³osów na g³owie ma przeciêtny cz³owiek?
 dziesiêæ
@@ -22,9 +22,9 @@ dziesiêæ tysiêcy
 sto tysiêcy
 milion
 c
-III zasada dynamiki Newtona mówi o:
-sensie ¿ycia
-zasadzie akcja-reakcja
-o przyspieszeniu
-o tym które pierogi s¹ najlepsze
-b
+Moment si³y opisuje zdolnoœæ si³y do wywo³ania obrotu. Wzór na moment si³y to:
+ramiê razy si³a
+ramiê do kwadratu razy si³a
+ramiê razy si³a do kwadratu
+ramiê do kwadratu razy si³a do kwadratu
+a
